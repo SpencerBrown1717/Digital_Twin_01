@@ -1,1 +1,269 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>!ngenuity AI</title>
+<meta name="description" content="Meet the Ingenuity AI. Amy, Charles, and Stan AI. Igniting growth, one conversation at a time." />
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--navy:#0A1D38;
+--navy-2:#0E2748;
+--navy-3:#15335C;
+--blue:#27A6E0;
+--blue-bright:#46B7EC;
+--blue-soft:#6FC2EC;
+--white:#FFFFFF;
+--mist:#AFC0D6;
+--faint:#6E809B;
+--line:rgba(255,255,255,.10);
+--r:22px;
+--shadow-lift:0 2px 4px rgba(0,0,0,.20),0 44px 80px -34px rgba(0,0,0,.65),0 0 0 1px rgba(39,166,224,.25);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+background:var(--navy);
+color:var(--white);
+font-family:'Hanken Grotesk',sans-serif;
+overflow-x:hidden;
+}
+
+.wrap{position:relative;z-index:1;}
+.shell{max-width:1180px;margin:0 auto;padding:0 32px;}
+
+nav{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:30px 0 0;
+}
+
+.mark{
+font-weight:800;
+font-size:26px;
+letter-spacing:-.03em;
+color:var(--white);
+text-decoration:none;
+}
+
+.mark .bang{color:var(--blue);}
+
+header{
+padding:104px 0 30px;
+}
+
+.eyebrow{
+font-size:12px;
+font-weight:700;
+letter-spacing:.26em;
+text-transform:uppercase;
+color:var(--blue-bright);
+margin-bottom:26px;
+}
+
+h1{
+font-weight:800;
+letter-spacing:-.035em;
+line-height:.97;
+font-size:clamp(46px,8.4vw,104px);
+max-width:14ch;
+}
+
+.lede{
+margin-top:32px;
+max-width:54ch;
+font-size:clamp(17px,1.55vw,20px);
+line-height:1.6;
+color:var(--mist);
+}
+
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+background:var(--navy-3);
+border-color:rgba(39,166,224,.45);
+box-shadow:var(--shadow-lift);
+}
+
+.card-top{
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.num{
+font-weight:700;
+font-size:15px;
+letter-spacing:.18em;
+color:var(--faint);
+}
+
+.glyph{
+width:46px;
+height:46px;
+border-radius:13px;
+background:#fff;
+display:grid;
+place-items:center;
+color:#0A1D38;
+}
+
+footer{
+margin-top:72px;
+border-top:1px solid var(--line);
+padding:34px 0 56px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.copy{
+color:var(--faint);
+font-size:13px;
+}
+
+@media (max-width:880px){
+.grid{
+grid-template-columns:1fr;
+}
+
+header{
+padding:64px 0 20px;
+}
+}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+<div class="shell">
+
+<nav>
+<a class="mark" href="#"><span class="bang">!</span>ngenuity</a>
+</nav>
+
+<header>
+<div class="eyebrow">Igniting Growth</div>
+
+<h1>
+Meet the Ingenuity AI.
+</h1>
+
+<p class="lede">
+A persistent executive cognition system that remembers strategic context across conversations.
+</p>
+</header>
+
+<section>
+<div class="agents-head">
+<h2>Choose your agent.</h2>
+
+<p>
+Each advisor maintains longitudinal memory, strategic continuity, and evolving executive context across sessions.
+</p>
+</div>
+
+<div class="grid">
+
+<!-- AMY -->
+<a class="card" href="http://20.112.124.34:5173/twin/twin?agent=amy">
+<div class="card-top">
+<div class="num">01</div>
+
+<div class="glyph">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+<path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>
+</svg>
+</div>
+</div>
+
+<h3>Amy AI</h3>
+
+<div class="role">Growth Strategist</div>
+
+<p class="desc">
+Persistent executive advisor focused on innovation velocity, strategic growth, and leadership cognition.
+</p>
+
+<span class="launch">
+Launch Amy →
+</span>
+</a>
+
+<!-- CHARLES -->
+<a class="card" href="http://20.112.124.34:5173/twin/twin?agent=charles">
+<div class="card-top">
+<div class="num">02</div>
+
+<div class="glyph">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+<path d="M3 21V8l9-5 9 5v13"/>
+</svg>
+</div>
+</div>
+
+<h3>Charles AI</h3>
+
+<div class="role">Operational Systems</div>
+
+<p class="desc">
+Operational cognition layer focused on execution systems, organizational resilience, and venture scaling.
+</p>
+
+<span class="launch">
+Launch Charles →
+</span>
+</a>
+
+<!-- STAN -->
+<a class="card" href="http://20.112.124.34:5173/twin/twin?agent=stan">
+<div class="card-top">
+<div class="num">03</div>
+
+<div class="glyph">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+<path d="M9 11l3 3 8-8"/>
+</svg>
+</div>
+</div>
+
+<h3>Stan AI</h3>
+
+<div class="role">Strategic Synthesis</div>
+
+<p class="desc">
+Synthesizes conversations, extracts recurring tensions, and maintains longitudinal executive continuity.
+</p>
+
+<span class="launch">
+Launch Stan →
+</span>
+</a>
+
+</div>
+</section>
+
+<footer>
+<a class="mark" href="#"><span class="bang">!</span>ngenuity</a>
+
+<div class="copy">
+© 2026 Ingenuity. Persistent executive cognition systems.
+</div>
+</footer>
+
+</div>
+</div>
+</body>
+</html>
+```
